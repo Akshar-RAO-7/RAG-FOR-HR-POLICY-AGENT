@@ -1,0 +1,361 @@
+1.
+INTRODUCTION ..........................................................................................................................................................................................4
+2.
+SCOPE..........................................................................................................................................................................................................4
+3.
+POLICY.........................................................................................................................................................................................................4
+3.1
+ALL PHYSICAL DEVICES................................................................................................................................................................................................................................ 4
+3.2
+COMPUTING DEVICES.................................................................................................................................................................................................................................... 5
+3.3
+BYOD/CYOD/COBO/COPE DEVICES .............................................................................................................................................................................................. 6
+3.4
+COMMUNICATION DEVICES/APPLICATIONS.......................................................................................................................................................................................... 6
+3.5
+PORTABLE STORAGE ...................................................................................................................................................................................................................................... 7
+3.6
+PRINTERS............................................................................................................................................................................................................................................................. 7
+3.7
+CAMERAS/CAMERA PHONES ................................................................................................................................................................................................................... 7
+3.8
+SOFTWARE/ SAAS................................................................................................................................................................................8
+3.9
+ACCESS RIGHTS .............................................................................................................................................................................................................................................. 8
+3.10
+WORKPLACE INTERNET............................................................................................................................................................................................................................... 9
+3.11
+EMAIL & MESSENGER .................................................................................................................................................................................................................................... 9
+3.12
+ONLINE STORAGE......................................................................................................................................................................................................................................... 10
+3.13
+ONLINE CODE REPOSITORIES ................................................................................................................................................................................................................. 10
+3.14
+SOCIAL MEDIA .............................................................................................................................................................................................................................................. 11
+3.15
+AI PLATFORMS ............................................................................................................................................................................................................................................. 11
+3.16
+DOCUMENT HANDLING & SHARING ..................................................................................................................................................................................................... 12
+4.
+POLICY EXEMPTIONS AND EXCEPTIONS .........................................................................................................................................12
+5.
+POLICY ENFORCEMENT .........................................................................................................................................................................13
+6.
+POLICY AWARENESS..............................................................................................................................................................................13
+7.
+POLICY VIOLATION .................................................................................................................................................................................13
+8.
+REPORTING VIOLATIONS......................................................................................................................................................................13
+9.
+REVIEWS AND AMENDMENTS .............................................................................................................................................................13
+11.
+REFERENCE...............................................................................................................................................................................................14
+12.
+GLOSSARY OF TERMS............................................................................................................................................................................14
+13.
+ANNEXURE A: EMPLOYEE AGREEMENT FORM FOR ACCEPTABLE USE POLICY (AUP) .......................................................15
+1. Introduction
+This Acceptable Use Policy (AUP) (this “Policy”) aligns with the information security management systems (ISMS) standards published by the International Organization for Standardization (ISO) and the International Electrotechnical Commission (IEC) as more specifically set forth in ISO 27001 and 27002. Implementing this Policy therefore helps Techwave comply with various aspects of such international data security standards.
+This policy provides guidelines on the acceptable use of IT Assets/Platforms listed below provided by Techwave, its subsidiaries, or its customers.
+1.
+All Physical Devices
+2.
+Computing Devices
+3.
+BYOD/CYOD/COBO/COPE Devices
+4.
+Communication devices/applications
+5.
+Portable storage
+6.
+Printers
+7.
+Cameras/Camera Phones
+8.
+Software/SaaS
+9.
+Access rights
+10.
+Internet
+11.
+Email & Messenger
+12.
+Online Storage
+13.
+Online code repositories
+14.
+Social Media
+15.
+AI Platforms
+16.
+Document Handling & Sharing
+2. Scope
+This AUP applies to all information systems owned, leased, or operated by Techwave or its Subsidiaries.
+The AUP applies to all users with direct or remote access to information and IT systems. This includes Employees, Volunteers, Contractors, Consultants & Business partners.
+The AUP applies to All Locations of Techwave or its Subsidiaries.
+3. Policy
+The policy is detailed in the below sections for respective areas. For all legal purposes, the user to whom the asset has been allocated will be considered the accountable and responsible person for th at asset even if the asset is used by another colleague/friend/relative/others.
+3.1 All Physical Devices
+We encourage employees to use assets provided by Techwave or its customers for business/work/official purposes. These may include but are not limited to Computing Devices, BYOD/CYOD/COBO/COPE Devices, Communication devices/applications, Portable storage, Printers, Cameras/Camera Phones, peripheral devices/accessories.
+Employees are accountable and responsible for the appropriate use and safeguarding of all physical devices provisioned though, the ownership of the asset lies with Techwave. This includes desktops, laptops, mobile phones, tablets, and any other hardware. User should not misuse or abuse equipment or attempt to tamper/modify it and are required to present for any audit/inspection and for routine checks by IT Support. Also, if your manager/ HR/ Infosec/ GRC team advise you to relinquish the asset you must immediately comply.
+Employees are required to return the devices in the original state (within acceptable limits of wear and tear resulting from normal business usage) including any modifications performed by Techwave’s IT Support team or the customer. In case of loss or theft or unauthorized usage, the user should report it immediately to IT Support team (itsupport@techwave.net), Reporting Manager & HRBP team.
+Techwave is not responsible for the confidentiality, integrity, availability, and security of personal data on any device which may be capable of storing and/or transmitting it. Incase personal data is inadvertently stored / copied on to the provided asset and is required to be transferred to an external storage, the user is required to reach out to IT Support. Such requests are left to the discretion of IT Support, InfoSec, GRC, Legal, HR, and Leadership team and, if approved, will have to be in alignment with the exception section of the Data Storage Devices Usage Policy (Document ID: TP-013-DSDUP).
+3.2 Computing Devices
+Techwave provides users with various computing devices, such as laptops, desktops, virtual machines, cloud instances, mobiles, tablets based on requirement to be able to execute work-related tasks efficiently. Users are required to use these assets diligently and should not attempt to install unauthorized software/visit unauthorized websites or modify system configurations.
+Employees must refrain from accessing/viewing/downloading the content listed below when using these devices.
+Note: If unsure, please check with your manager / HR / Infosec etc.
+Table 3.2a: List of Restricted content
+Streaming Media
+Sites that stream audio or video content for free or purchase, including online radio stations, streaming music services, and the archiving of podcasts, Streaming audio, or video from websites other than for approved training purposes/other than business purpose.
+Copyright Infringement
+Domains with illegal content, such as content that allows the illegal download of software or other intellectual property, which poses a potential liability risk.
+Unauthorized software or engaging in activities that could compromise network security.
+Malware/Grayware
+Sites containing or known to host malicious content, executables, scripts, viruses, trojans, and code. Also, sites with content that do not pose a direct security threat but that display other intrusive behaviour and tempt end users to grant remote access or perform other unauthorized actions .
+Hacking
+Sites related to the illegal or questionable access to or use of communications equipment or software, including the development and distribution of such programs, how-to-advice, or tips that may result in the compromise of networks and systems. Includes sites that facilitate the bypass of licensing and digital rights systems.
+Proxies/Anonymizers
+Proxy servers and other methods that bypass URL filtering or monitoring.
+Cryptocurrency
+Sites that promote cryptocurrencies, cryptomining (but not embedded crypto miners) sites, cryptocurrency exchanges and vendors, and sites that manage cryptocurrency wallets and ledgers.
+Gambling/Gaming Content
+Websites that facilitate the exchange of real or virtual money through lotteries or gambling, as well as sites that provide online play or downloads of video or computer games, game reviews, tips, cheats, or related publications and media. This includes sites that offer instructions for nonelectronic games, facilitate the sale or trade of board games, or support or host online sweepstakes and giveaways.
+Explicit content
+Sites with any sexually explicit content, media (including language, games, or comics, nude or seminude), art, or products, online groups or forums that are sexually explicit in nature, and sites that promote adult
+services, such as video or telephone conferencing, escort services, and strip clubs.
+Dating
+Sites offering online dating services, advice, or other personal ads.
+Substance abuse
+Sites that promote the abuse of both legal and illegal drugs, the use and sale of drug-related paraphernalia, or the manufacturing or selling of drugs, Sites to purchase or sale of contraband, and pertain to the sale, manufacturing, or use of alcohol or tobacco products, and related paraphernalia. Includes sites related to electronic cigarettes.
+Extremist/Unethical ideology
+Websites that propagate terrorism, extremism, racism, fascism, or other harmful beliefs/ideologies that discriminate against people based on their gender, region, ethnicity, race, religion, and creed
+Weapons
+Sites that handle sales or offer instructions on making and using weapons.
+Other Unauthorized Sites
+Unauthorized file repository site, Unlawful or sites restricted by regulatory authorities or by the law of the land. Sites for financial or material abuse, Inappropriate, offensive, etc.,
+3.3 BYOD/CYOD/COBO/COPE Devices
+The use of Bring Your Own Device (BYOD), Choose Your Own Device (CYOD), Company-Owned Business Only (COBO), and Corporate-Owned Personally Enabled (COPE) devices is subject to the following guidelines.
+•
+Registration: Employees intending to use personal devices for work-related tasks must register their devices with the IT Support for compliance verification and security configuration, along with BU head approval and business justification to use personal device for official purpose.
+•
+Security Compliance: All BYOD/CYOD devices must comply with company-mandated security controls/measures, including but not limited to encryption, antivirus software installation, and password protection.
+•
+Data Protection: Employees are responsible for safeguarding the company data on their personal devices, adhering to data backup procedures and encryption protocols as outlined in the AUP and Information security Policy.
+•
+Network Access: Access to company networks and resources from personal devices is granted only upon adherence to established security protocols and authentication procedures, along with BU head approval and business justification to use personal device for official purpose.
+•
+Policy Adherence: Users of BYOD/CYOD/COBO/COPE devices are expected to comply fully with the provisions of the AUP, exercising responsible and ethical use of company resources at all times.
+•
+Revocation of Access: In the event of policy violations or security breaches, the company reserves the right to revoke access privileges to company networks and resources from personal devices, as deemed necessary.
+3.4 Communication Devices/Applications
+Communication devices and applications, including phones, tablets, softphones, and other communication tools, play a crucial role in facilitating efficient communication and collaboration. Adhere to the listed clauses below for use of communication devices/applications.
+•
+Authorized Use: Communication devices and applications may only be used for legitimate business purposes related to the responsibilities of your role within the organization. Personal use should be limited and should not interfere with job responsibilities or productivity.
+•
+Data Security: Exercise caution when using communication devices and applications to transmit sensitive or confidential information. Utilize encryption, secure channels, and other appropriate measures to protect data from unauthorized access or interception.
+•
+Device Management: Keep communication devices secure by implementing strong authentication methods, regular software updates, and security patches. Report lost or stolen devices to the IT Support immediately.
+•
+Remote Access: When accessing company resources remotely using communication devices or applications, ensure that secure connections are established, and that data transmission is encrypted to prevent interception or unauthorized access.
+•
+Monitoring and Logging: Techwave reserves the right to monitor and log communications conducted through company-owned devices or networks. This may include recording call logs, text messages, emails, audio, video conference calls, meetings, event streaming and other forms of communication for security, compliance, and auditing purposes.
+•
+Reporting Security Incidents: Promptly report any suspected security incidents, breaches, or vulnerabilities related to communication devices or applications to the IT Support, Infosec team and reporting manager. Timely reporting is essential for mitigating risks and preventing further damage.
+•
+Compliance: Ensure compliance with all applicable laws, regulations, industry standards, and company policies governing the use of communication devices and applications. This includes but is not limited to privacy laws, data protection regulations, and industry-specific guidelines.
+3.5 Portable Storage
+The use of portable storage devices, such as USB drives or external hard drives, is permitted for work- related purposes only. Users must ensure that these devices do not introduce security risks, and they should not be used to store sensitive or confidential information without proper encryption.
+3.6 Printers
+Printers within the company infrastructure serve as essential tools for document management and operational efficiency. To ensure responsible and efficient use of printing resources, the following guidelines are established.
+•
+Authorized Usage: Printing activities should be limited to business-related documents and materials essential for job responsibilities. Personal printing should be kept to a minimum and only permitted when necessary for work purposes.
+•
+Printing at Home: Where users need to print documents/any information pertaining to Techwave, its subsidiaries, their customers, or their partners/vendors at home to execute essential job duties, the user may do so only with prior approval by their reporting manager. This must adhere to Data Classification and Data Privacy policies and all relevant company policies for printing and safe disposal (Disposal of printed documents containing sensitive information must be done securely).
+•
+Resource Conservation: Employees are encouraged to minimize unnecessary printing and utilize digital alternatives where feasible to reduce paper consumption and environmental impact. Duplex printing (printing on both sides of the paper) should be utilized whenever possible to conserve resources.
+•
+Confidentiality and Security: Printed documents containing sensitive or confidential information must be handled with care. Employees are responsible for promptly collecting their printed materials from the printer and ensuring that any confidential documents are not left unattended. Disposal of printed documents containing sensitive information must be done securely, either through shredding or other approved methods, to prevent unauthorized access or data breaches.
+•
+Maintenance and Reporting: Any issues with printers, including malfunctions, paper jams, or low toner/ink levels, should be promptly reported to the IT Support team for resolution. Employees should not attempt to repair printers themselves unless specifically trained to do so.
+•
+Compliance with Policies: Printer usage must adhere to all relevant company policies, regardless of the location (in office, at remotely working or at home) including but not limited to the Acceptable Use Policy (AUP), data security policies, and environmental sustainability guidelines. Violations of printer usage policies may result in disciplinary action.
+3.7 Cameras/Camera Phones
+Cameras and camera phones are valuable assets for capturing moments and facilitating communication. However, their use within the workplace can present potential risks to privacy, security, and intellectual property. To maintain a secure and professional environment, the following guidelines have been established.
+•
+Respect for Privacy: Employees must respect the privacy and confidentiality of individuals within the workplace. The use of cameras or camera phones to capture images or videos in areas where privacy is expected, such as restrooms, locker rooms, or private offices, is strictly prohibited.
+•
+Intellectual Property: Employees should refrain from using cameras or camera phones to capture, reproduce, or transmit copyrighted materials, proprietary information, or trade secrets without proper authorization. This includes documents, computer screens, whiteboards, or any other sensitive information that may be visible.
+•
+Obtaining Consent: Prior consent must be obtained from individuals before capturing their image or recording their voice in a professional or work-related capacity. This includes meetings, events, or any other situations where individuals may have a reasonable expectation of privacy.
+•
+Security Considerations: To prevent unauthorized access to sensitive areas or information, the use of cameras or camera phones for surveillance or reconnaissance purposes is strictly prohibited unless expressly authorized by management for security purposes.
+•
+Social Media and Public Sharing: Employees should exercise caution when posting images or videos captured in the workplace on social media platforms or other public forums. avoid disclosing sensitive information of customers logo/branding & data, that may compromise the security of the organization.
+•
+Company-Owned Devices: Employees using company-owned cameras or camera phones are expected to adhere to these guidelines and use the devices responsibly in accordance with company policies. Any misuse or unauthorized use of company-owned devices may result in disciplinary action.
+•
+Personal Devices: Employees using personal cameras or camera phones within the workplace must ensure that their usage complies with company policies and does not disrupt productivity, violate privacy rights, or compromise security.
+Note: If your manager/ HR/ Infosec/ GRC team advise you to sitch off the phone/camera you must immediately comply.
+•
+Reporting Misuse: Employees who witness or suspect the misuse of cameras or camera phones in violation of this policy should report the incident to their supervisor or the appropriate authorities (Infosec team/HR team) for investigation and resolution.
+3.8 Software/ SaaS
+Employees must adhere to software licensing agreements and only use authorized software provided by the organization. Unauthorized installation, distribution, or use of software is strictly prohibited.
+•
+All internal IT/security tools (Clients/Agents), and software’s are the responsibility of the ITS team to install and modify on need basis, they would install such software in all applicable Techwave IT assets.
+•
+Similarly, BU specific applications and tools are the responsibility of the respective business teams / Project teams.
+•
+Any employee requiring either of the categories of tools/ software need prior approval from authorized manager, so that the installation of the requested tool/ software will be taken care of, post software validation process by Infosec & compliance checks by GRC.
+Note: This includes freeware/ trail versions/ licensed software’s/ Third party SaaS
+3.9 Access Rights
+Access rights enable employees to access and utilize various systems, applications, and resources within the organization to perform their job responsibilities effectively. This policy outlines the acceptable use of access rights by employees of Techwave to ensure security, integrity, and confidentiality of company information.
+Users must use the provisioned access diligently. Unauthorized access to any system or data or sharing of credentials is strictly prohibited. User Access rights must be reviewed by respective Project Managers/Department Head/Delivery team regularly and updated as needed. Please adhere to the list below on use of access rights.
+•
+Authorized Access: Access rights are granted to employees based on their job responsibilities and specific business needs. Access to systems, applications, and data should be limited to what is necessary to perform assigned tasks effectively.
+•
+Confidentiality: Respect the confidentiality of company information accessed through granted access rights. Exercise caution when handling sensitive or proprietary information and avoid unauthorized disclosure or sharing of such information.
+•
+Data Security: Take appropriate measures to ensure the security and integrity of data accessed through granted access rights. This includes safeguarding access credentials, using strong, unique passwords, and adhering to security protocols and procedures.
+•
+Password Discipline: Do not share access credentials or login credentials with unauthorized individuals or entities. Access rights are non-transferable and should only be used by the authorized employee to whom they are assigned.
+•
+Access Revocation: Access rights may be revoked or modified at any time based on changes in job responsibilities, termination of employment, or security considerations. Employees are responsible for promptly returning any company-owned equipment or materials upon termination of access rights.
+•
+Monitoring and Logging: Techwave reserves the right to monitor and log access to systems, applications, and data accessed through granted access rights. This may include recording login activities, access times, and actions performed for security and auditing purposes.
+•
+Compliance: Ensure compliance with all applicable laws, regulations, industry standards, and company policies governing access rights and data security. This includes but is not limited to privacy laws, data protection regulations, and industry-specific guidelines.
+3.10 Workplace Internet
+We encourage employees to use the Techwave provided internet at the workplace for business/ work/official purposes only.
+Connecting personally owned devices to the office network without prior approvals from BU Head, IT Team, Infosec and GRC is strictly prohibited.
+Employees must be mindful of bandwidth usage and avoid downloading or streaming large files without authorization.
+Employees must refrain from accessing/viewing/downloading the Restricted content. Refer “Table 3.2a: List of Restricted content” under section “3.2 Computing Devices”. If unsure about the sites you intend to visit, please check with your manager / HR/ IT Support.
+3.11 Email & Messenger
+Techwave’s Email and messaging systems are for professional communication. Employees should not use these platforms for personal matters or share sensitive information to external sources, be cautious of phishing attempts and report any suspicious emails immediately.
+Techwave email accounts should be used for official communication. Sending unsolicited emails (spam), phishing attempts, or any form of malicious content is forbidden.
+Employees should refrain from utilizing the official email ID for any online purchases/ subscriptions/ services. In case an exception is required, user should approach IT support team with business justification and BU head approval for temporary/disposable Email ID creation.
+Employees must ensure that personal correspondence does not interfere with their duties .
+•
+If Employee receives an email message in error from the legitimate sources, then they must:
+o
+Immediately notify the sender by return email and delete the message and any attachments.
+•
+If they receive any spam message (i.e., unsolicited commercial email) they should under no circumstances reply to it, rather report SPAM to infosec team and shouldn’t delete it from the mailbox until Infosec team confirmation.
+•
+Employees should be cautious of using email to send confidential information to other people, either inside or outside the Techwave network. If there is a need to transmit confidential information by email, they should consult with the Infosec team for advice on the best way to do this.
+•
+Employees have a right to report a message that they believe is offensive, humiliating or intimidating that they believe was deliberately sent to them, other than spam. All complaints will be treated impartially and confidentially and will be addressed promptly. They can make their complaints to the manager/ HR department.
+3.12 Online Storage
+Online storage services provide convenient and scalable solutions for storing and accessing digital files and data. The policy outlines the use of online storage platforms by employees of Techwave to ensure the security, confidentiality, and integrity of company information, while utilizing online storage services for business purposes. Please adhere to the list below on use of Online storage.
+•
+Authorized Use: Online storage services may only be used for legitimate business purposes related to the responsibilities of your role within the organization. Personal use, including storing personal files or engaging in non-work-related activities, is strictly prohibited.
+•
+Data Security: Exercise caution when storing sensitive or confidential information on online storage platforms. Encrypt sensitive data using the highest available encryption standards to ensure protection against unauthorized access or data breaches.
+•
+Data Ownership: Data Owners should simplify access rights and permissions for users to store data on online storage platforms. Ensure that company-owned data remains the property of Techwave, and customer data should be used and stored in accordance with relevant agreements, laws, and regulations.
+•
+Sharing and Collaboration: Use online storage platforms to facilitate collaboration and sharing of documents and files within the organization. However, exercise caution when sharing sensitive or confidential information, and restrict access to authorized individuals (External/Internal) only.
+•
+Backup and Recovery: Regularly backup important files and data stored in Local machines to Organization’s preferred online storage platform (OneDrive/SharePoint) to prevent loss in case of accidental deletion, hardware failure, or other unforeseen events.
+•
+Account Security: Maintain the security of your online storage account by using strong, unique passwords and enabling two-factor authentication wherever possible. Avoid sharing account credentials with others and repor t any suspected unauthorized access to IT Support, Infosec and Reporting manager immediately.
+•
+Monitoring and Compliance: Techwave reserves the right to monitor the usage of online storage services accessed through company-owned devices or networks. Violations of this policy may result in disciplinary action, up to and including termination of employment.
+•
+Compliance: Ensure compliance with all applicable laws, regulations, industry standards, and company policies governing data storage and protection. This includes but is not limited to privacy laws, data protection regulations, and industry-specific guidelines.
+3.13 Online code repositories
+Online repositories such as GitHub/ GitLab, Bitbucket, Jenkins etc. but not limited to, are code repository platforms for collaborative software development and version control. This section outlines the acceptable use of code repositories such as GitHub/Gitlab by Techwave employees to ensure the security, confidentiality, and integrity of company information while utilizing them for business purposes.
+•
+Authorized Use: These may only be used for legitimate business purposes related to the responsibilities of your role within the organization. Copying, modifying or uploading Techwave/ Its customer’s code in a personal/public repository is strictly prohibited. In case of any data/code that must be upload/download require prior approvals from respective project manager.
+•
+Code Security: Exercise caution when storing and sharing code on these platforms. Ensure that sensitive or proprietary code is appropriately protected through access controls and review processes. Take necessary precautions to avoid inadvertently exposing confidential information through code repositories.
+•
+Corporate Ownership: Projects hosted on official code repository platforms remain the property of Techwave. Techwave owns the right of intellectual property and permissions on the original work to use, modify, and authorized for redistribution.
+•
+Security Best Practices: Maintain the security of your official repository account by using strong, unique passwords and enabling two-factor authentication. Exercise caution when granting access to repositories and ensure that access rights are aligned with project requirements and organizational policies.
+•
+Compliance: Ensure compliance with all applicable laws, regulations, industry standards, and company policies when using repository platforms. This includes but is not limited to intellectual property laws, export control regulations, and company-specific guidelines for code management and version control.
+•
+Monitoring and Compliance: Techwave reserves the right to monitor the usage of repository platforms accessed through company-owned devices or networks. Violations of this policy may result in disciplinary action, up to and including termination of employment.
+3.14 Social Media
+Social media platforms offer valuable opportunities for professional networking, brand promotion, and communication. However, they also pose risks to the security, reputation, and confidentiality of our organization. The acceptable use of social media by employees of Techwave outlines, to mitigate risks and ensure responsible online conduct in utilizing social media platforms for professional or personal purposes in connection with their employment or representation of the organization.
+•
+Professional Conduct: When representing Techwave on social media platforms, employees are expected to maintain professionalism, integrity, and respect for others always. Personal opinions should be clearly distinguished from those of the organization.
+•
+Confidentiality: Employees must adhere to the organization's confidentiality agreements and protect sensitive information from disclosure on social media. This includes proprietary information, customer data, and internal discussions.
+•
+Security Awareness: Exercise caution when sharing personal or company-related information online. Be mindful of phishing scams, malware, and other security threats that may target social media users. Report any suspicious activity to the IT Support/ Infosec department immediately.
+•
+Brand Protection: Employees should refrain from posting content that may damage the reputation or interests of the organisation. Avoid making disparaging remarks about competitors, clients, or colleagues, and seek approval from the appropriate authority before sharing company-related content.
+•
+Compliance: Ensure compliance with relevant laws, regulations, and industry standards when engaging in social media activities. This includes copyright, trademark, privacy, and data protection laws.
+•
+Personal Use: While limited personal use of social media during work hours may be permitted, it should not interfere with job responsibilities or productivity. Exercise discretion and good judgment when accessing social media platforms on company devices or networks.
+•
+Use of organisation data: Be diligent when providing details on AI Platforms, to ensure organisation or customer specific data is not fed into the platform. Adhere to all relevant data protection laws and company policies regarding the collection, storage, and processing of data, including personally identifiable information (PII).
+Note: Please refer to the Do’s and Don’ts of Social media usage in Employee Handbook.
+3.15 AI Platforms
+AI platforms approved to use in Techwave are “Open AI ChatGPT, Microsoft Co-pilot, Google Gemini, and Anthropic”. These platforms may be used to enhance efficiency, productivity, and decision-making processes to deliver superior services and solutions to clients.
+Any use of non-approved AI technologies must be approved for use by submitting a request including justification to respective project manager and BU head. Infosec team helps to validate the platform and provide approval to use the same based on the validation results. Any AI technology required for use in client engagement is subject to approval of the terms and conditions of the client engagement along with BU head approval and regardless of whether or not the technology is approved for company use. Such use of AI technology is strictly limited to the client engagement and cannot be used for the company without approval.
+The use of AI tools also brings up new challenges in terms of compliance, regulatory, information security and data protection. This policy is a preliminary guide for employees on how to be safe, secure, and
+compliant when using AI tools, especially when it involves the sharing of potentially sensitive organizational, private and customer information.
+•
+Authorized Use: The AI Platform may only be used for legitimate business purposes related to the responsibilities of your role within the organization. Unauthorized use, including personal activities or unrelated to work, is strictly prohibited.
+•
+Ethical Use: Ensure that AI technologies are used in an ethical manner, avoiding bias, discrimination, or harm to individuals or groups. Be mindful of the potential impact of AI algorithms on society, and prioritize fairness, transparency, and accountability in your work, Refer Techwave COBC Policy document for more details.
+•
+Intellectual Property: Respect intellectual property rights and proprietary information when using the AI Platform. Do not use unauthorized or pirated software, algorithms, datasets, or other materials that may infringe upon the rights of others.
+•
+Accuracy and Reliability: Use of AI without oversight may face misinformation or other issues including legal, due to incorrect or inappropriate content generated by LLMs. Hence, outward directed communication like Marketing/Website Content needs to be scrutinized with a human in loop before publishing externally. Validate results through rigorous testing, verification, and validation processes, and clearly communicate any limitations or uncertainties associated with the output.
+•
+Use of organisation data: Employees must exercise discretion when sharing information publicly, be diligent when providing details on AI Platforms, to ensure organisation or customer specific data is not fed into the platform. Adhere to all relevant Techwave’s data classification, data privacy and protection laws and company policies regarding the collection, storage, and processing of data, including personally identifiable information (PII).
+•
+Compliance: Ensure compliance with all applicable laws, regulations, industry standards, and company policies governing the use of AI technologies. This includes but is not limited to privacy laws, data protection regulations, and industry-specific guidelines.
+3.16 Document Handling & Sharing
+Documents containing sensitive or confidential information should be handled diligently. Proper authorization must be obtained before sharing such documents, both internally and externally. Use secure methods for document sharing and report any unauthorized access immediately. Accessing unauthorized data or using data for personal gains is strictly prohibited and a violation of Techwave’s Information Security Policies.
+Classification of sensitive information in electronic/physical form is specified in Information asset classification and labeling Policy (QP-043-IACL). Unauthorized disclosure of confidential or sensitive information would be considered a breach of the latter.
+4. Policy Exemptions and Exceptions
+No individual, team, or group (who is part of the interested parties) is exempt from this policy. However, exceptions to limited processes within this policy can be made subject to appropriate business justification and respective BU Head approvals.
+Some examples:
+•
+A client may request laptops allocated to their project, to be provided with original configuration from OEM and not Techwave image due to business reasons which must be honored as per the agreement of engagement.
+•
+A client may request NOT to install specific software on laptops allocated to their project and instead suggest alternative software due to their own regulatory, statutory, and legal obligations, or technical dependencies or fair-trade practices or avoid usage of their competitor’s software.
+•
+For business reasons, a client may request you to utilize an Email Service, Collaborative platform, or any other platforms of their choice, rather than those provisioned by Techwave.
+5. Policy Enforcement
+The policy is enforced on all Techwave users. Every user must read, understand, and comply with this AUP (Acceptable use policy) for ensuring the safety & security of Techwave Information systems. For any queries about this policy and how it applies to you, please seek advice from your manager or, send an e-mail enquiry to Itsupport@techwave.net
+IT Support/ InfoSec teams will verify compliance with this policy through various methods, including but not limited to monitoring, physical checks, several tools’ reports, internal and external audits, and available monitoring tools. Also, if any employee notices users not complying with this policy, they are required to report such cases to the IT Support/InfoSec team for investigation, otherwise shall be deemed non- compliant with this policy.
+6. Policy Awareness
+It is the responsibility of every Employee to ensure that they are aware of the policy and is essential for maintaining a secure and compliant working environment, with respect to this, Techwave emphasizes the following measures.
+•
+Induction Training: Upon onboarding, all employees must undergo comprehensive induction training, including familiarization with the Acceptable Use Policy (AUP). This training session provides an overview of the AUP's key principles and expectations.
+•
+Acknowledgment and Agreement: Prior to commencing their roles, associates are required to review and sign
+the AUP, thereby acknowledging their understanding of its contents and agreeing to adhere to its provisions. This formal acknowledgment process underscores the importance of compliance with company policies.
+•
+Regular Communication: The IT Support team plays a pivotal role in fostering policy awareness by regularly disseminating informative email communications to all employees. These communications serve to reinforce understanding of the AUP and highlight any updates or reminders regarding acceptable use practices.
+•
+Awareness Initiatives: Periodically, Techwave conducts awareness initiatives such as distributing informational flyers or hosting informational sessions to reinforce awareness of the AUP among employees. These initiatives serve as additional channels for communicating policy guidelines and expectations.
+•
+Customer AUP Compliance: In addition to adhering to Techwave’s internal policies, all employees are expected to follow customer’s AUP and information security policies. This ensures alignment with the customer’s contractual requirements and promotes positive business relationships.
+7. Policy Violation
+Violation of AUP or any unethical practices/manipulations on Techwave information systems could result in disciplinary actions as per disciplinary process(HP-002-DISA Procedure for Initiating disciplinary actions), up to and including termination of employment. Additionally, legal action may be taken for serious violations that compromise the Techwave's security, reputation, or legal compliance.
+Unless specifically granted in this policy, any non-business use of the Company's systems is expressly forbidden.
+8. Reporting Violations
+Any employee who becomes aware of a potential violation of this AUP must immediately report it to their supervisor/manager, HR, Infosec office, GRC team or IT Team. Such report will be kept anonymous; In the event it is found that other people were aware but have not disclosed it to relevant teams , disciplinary process will be initiated against them as well.
+9. Reviews and Amendments
+This AUP will be reviewed annually and on need basis by the IT Support and updated as necessary to address emerging security risks and technology advancements. Employees will be notified of any policy changes, and they are responsible for familiarizing themselves with the updated policies.
+By using Techwave's information systems and assets, all employees and authorized users acknowledge their understanding and compliance with this Acceptable Use Policy.
+10. RACI Matrix
+The below RACI matrix applies to this process:
+Responsible - Person(s) responsible for developing and
+implementing the process
+IT Support
+Accountable - Person who has ultimate accountability and
+authority of the process
+CISO
+Consulted - Person(s) or groups to be consulted prior to final process implementation
+OCG, HR, Legal, GRC, InfoSec, IMS/CMS, and Admin
+Informed - Person(s) or groups to be informed after policy
+implementation or amendment.
+All employees of Techwave
