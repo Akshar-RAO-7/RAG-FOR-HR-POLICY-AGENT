@@ -4,6 +4,8 @@ This is the single entry point that main.py (CLI) and app.py (Streamlit)
 both call. Each step is handled by its own small module.
 """
 
+from langchain_core.tools import tool
+
 from hr_assistant import config
 from hr_assistant.agent import create_hr_agent
 from hr_assistant.document_loader import load_document
@@ -46,8 +48,14 @@ def build_hr_assistant(file_path: str = config.data_file_path):
     vector_store = build_vector_store_for_document(file_path)
     retriever = get_retriever(vector_store)
 
+    @tool
+    def search_hr_policy(query: str) -> str:
+        """Search the HR policy document for relevant information."""
+        docs = retriever.invoke(query)
+        return "\n\n".join(doc.page_content for doc in docs)
+
     llm = get_llm()
-    agent = create_hr_agent(llm, [retriever])
+    agent = create_hr_agent(llm, [search_hr_policy])
 
     return agent
 
