@@ -8,8 +8,6 @@ from hr_assistant import config
 from hr_assistant.agent import create_hr_agent
 from hr_assistant.document_loader import load_document
 from hr_assistant.llm import get_llm
-from hr_assistant.splitter import split_into_chunks
-from hr_assistant.Tools import create_search_tool
 
 from hr_assistant.vector_store import (
     build_vector_store,
@@ -22,7 +20,7 @@ from hr_assistant.vector_store import (
 # data ingestion
 
 def build_vector_store_for_document(file_path: str = config.data_file_path):
-    """Load + split + embed the document,
+    """Load + embed the document,
     reusing the Qdrant Cloud collection if we have one."""
     if vector_store_exists():
         print("Found an existing Qdrant Cloud collection, connecting to it (fast, no re-embedding).")
@@ -30,10 +28,9 @@ def build_vector_store_for_document(file_path: str = config.data_file_path):
 
     print("No Qdrant Cloud collection found, building one from scratch...")
     documents = load_document(file_path)
-    chunks = split_into_chunks(documents)
-    print(f"Loaded '{file_path}' and split it into {len(chunks)} chunks.")
+    print(f"Loaded '{file_path}' with {len(documents)} documents.")
 
-    vector_store = build_vector_store(chunks)
+    vector_store = build_vector_store(documents)
     print("Vector store built and uploaded to Qdrant Cloud.")
     return vector_store
 
@@ -46,10 +43,9 @@ def build_hr_assistant(file_path: str = config.data_file_path):
 
     vector_store = build_vector_store_for_document(file_path)
     retriever = get_retriever(vector_store)
-    search_tool = create_search_tool(retriever)
 
     llm = get_llm()
-    agent = create_hr_agent(llm, [search_tool])
+    agent = create_hr_agent(llm, [retriever])
 
     return agent
 
