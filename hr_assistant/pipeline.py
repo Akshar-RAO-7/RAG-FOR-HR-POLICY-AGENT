@@ -1,9 +1,3 @@
-"""Wires all the components together into one ready-to-use agent.
-
-This is the single entry point that main.py (CLI) and app.py (Streamlit)
-both call. Each step is handled by its own small module.
-"""
-
 from langchain_core.tools import tool
 
 from hr_assistant import config

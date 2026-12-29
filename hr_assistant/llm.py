@@ -1,5 +1,3 @@
-''' connect the llm to the bran of the assistant '''
-
 from langchain_groq import ChatGroq
 from hr_assistant import config
 from hr_assistant.logger import get_logger

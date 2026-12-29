@@ -23,3 +23,11 @@ ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
 2026-12-29 13:38:46,716 | INFO | hr_assistant.pipeline | HR assistant agent built successfully.
 2026-12-29 13:38:46,716 | INFO | __main__ | HR assistant agent initialized and cached.
 2026-12-29 13:38:46,716 | INFO | __main__ | Initialized empty chat message history in session state.
+2026-12-29 13:48:03,543 | ERROR | asyncio | Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\adeshaveni\AppData\Local\Programs\Python\Python312\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\adeshaveni\AppData\Local\Programs\Python\Python312\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host

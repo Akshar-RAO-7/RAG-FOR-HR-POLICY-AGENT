@@ -1,5 +1,3 @@
-'''step 4 :store chunk embeddings in FAISS so we can search them '''
-
 import os 
 from langchain_community.vectorstores import FAISS
 

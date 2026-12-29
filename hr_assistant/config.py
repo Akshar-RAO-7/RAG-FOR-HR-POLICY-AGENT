@@ -1,5 +1,3 @@
-'''all settings for the project live here are defined here.'''
-
 import os
 from dotenv import load_dotenv
 
@@ -8,14 +6,6 @@ load_dotenv()
 ### env variables
 groq_key = os.getenv("GROQ_API_KEY")
 jina_key = os.getenv("JINA_API_KEY")
-
-#tracing 
-### LangSmith tracing
-LANGSMITH_TRACING = os.getenv("LANGSMITH_TRACING", "false")
-LANGSMITH_ENDPOINT = os.getenv("LANGSMITH_ENDPOINT", "https://api.smith.langchain.com")
-LANGSMITH_API_KEY = os.getenv("LANGSMITH_API_KEY", "")
-LANGSMITH_AGENT_ID = os.getenv("LANGSMITH_AGENT_ID", "rag-hr-agent")
-LANGSMITH_PROJECT = os.getenv("LANGSMITH_PROJECT", LANGSMITH_AGENT_ID)
 
 
 data_file_path = os.path.join('data', 'hr_policy.txt')

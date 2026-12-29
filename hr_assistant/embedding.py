@@ -1,5 +1,3 @@
-'''step 3: turn text into numbers using embeddings'''
-
 from langchain_community.embeddings import JinaEmbeddings
 
 from hr_assistant import config

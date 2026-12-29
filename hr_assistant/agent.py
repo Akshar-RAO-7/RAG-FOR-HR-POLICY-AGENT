@@ -1,5 +1,3 @@
-"""Step 7: create_hr_agent — build the agent that ties the LLM and the search tool together."""
-
 from langchain.agents import create_agent
 from hr_assistant import config
 from hr_assistant.logger import get_logger

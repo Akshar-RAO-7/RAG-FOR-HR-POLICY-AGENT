@@ -1,5 +1,3 @@
-'''step 5 : wrap the retriever as tool can call.'''
-
 from langchain.tools import tool
 from hr_assistant.logger import get_logger
 
