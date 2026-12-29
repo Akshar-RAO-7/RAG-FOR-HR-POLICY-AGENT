@@ -1,6 +1,6 @@
 """Streamlit chat app for the HR Policy Assistant.
 
-Run with:  streamlit run app.PY
+Run with:  streamlit run app.py
 """
 
 import streamlit as st
