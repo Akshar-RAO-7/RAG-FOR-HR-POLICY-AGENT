@@ -9,23 +9,28 @@ load_dotenv()
 groq_key = os.getenv("GROQ_API_KEY")
 jina_key = os.getenv("JINA_API_KEY")
 
-## define path -data / vectorstore
+#tracing 
+### LangSmith tracing
+LANGSMITH_TRACING = os.getenv("LANGSMITH_TRACING", "false")
+LANGSMITH_ENDPOINT = os.getenv("LANGSMITH_ENDPOINT", "https://api.smith.langchain.com")
+LANGSMITH_API_KEY = os.getenv("LANGSMITH_API_KEY", "")
+LANGSMITH_AGENT_ID = os.getenv("LANGSMITH_AGENT_ID", "rag-hr-agent")
+LANGSMITH_PROJECT = os.getenv("LANGSMITH_PROJECT", LANGSMITH_AGENT_ID)
 
-data_file_path = os.path.join( 'data', 'hr_policy.txt')
 
-## vectorstore 
-
-## In memory 
-#presistent memory vectorstore path
+data_file_path = os.path.join('data', 'hr_policy.txt')
+DATA_FILE_PATH = data_file_path
 
 vector_store_path = os.path.join('data', 'faiss_index')
+VECTOR_STORE_PATH = vector_store_path
+
+embedding_model_name = 'jina-embeddings-v2-base-en'
+EMBEDDING_MODEL_NAME = embedding_model_name
 
 ## models
 ## llm model name
 llm_model_name = "openai/gpt-oss-120b"
 LLM_MODEL_NAME = llm_model_name
-
-embedding_model_name = 'jina-embeddings-v2-base-en'
 
 ### chunk / text split config
 # chunk size

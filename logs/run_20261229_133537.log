@@ -1,0 +1,25 @@
+2026-12-29 13:35:40,462 | INFO | __main__ | Initializing HR assistant agent for Streamlit app...
+2026-12-29 13:35:40,462 | INFO | hr_assistant.pipeline | Building HR assistant for file: 'data\hr_policy.txt'...
+2026-12-29 13:35:40,462 | INFO | hr_assistant.tracing | LangSmith tracing ENABLED - project 'rag-hr-agent', traces at https://smith.langchain.com
+2026-12-29 13:35:40,462 | INFO | hr_assistant.vector_store | Checking if vector store exists at 'data\faiss_index': False
+2026-12-29 13:35:40,463 | INFO | hr_assistant.pipeline | No Qdrant Cloud collection found, building one from scratch...
+2026-12-29 13:35:40,469 | INFO | hr_assistant.document_loader | Loading document from 'data\hr_policy.txt'
+2026-12-29 13:35:40,471 | INFO | hr_assistant.document_loader | Loaded 1 document(s)
+2026-12-29 13:35:40,473 | INFO | hr_assistant.splitter | Split document(s) into 136 chunk(s)
+2026-12-29 13:35:40,473 | INFO | hr_assistant.pipeline | Loaded 'data\hr_policy.txt' and split it into 136 chunks.
+2026-12-29 13:35:40,475 | INFO | hr_assistant.vector_store | Building FAISS vector store from 136 chunks...
+2026-12-29 13:35:40,475 | INFO | hr_assistant.embedding | Initializing embeddings model 'jina-embeddings-v2-base-en'
+2026-12-29 13:35:48,473 | INFO | faiss.loader | Loading faiss with AVX2 support.
+2026-12-29 13:35:48,474 | INFO | faiss.loader | Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+2026-12-29 13:35:48,474 | INFO | faiss.loader | Loading faiss.
+2026-12-29 13:35:48,528 | INFO | faiss.loader | Successfully loaded faiss.
+2026-12-29 13:35:48,561 | INFO | hr_assistant.vector_store | FAISS vector store built successfully.
+2026-12-29 13:35:48,561 | INFO | hr_assistant.pipeline | Vector store built and uploaded to Qdrant Cloud.
+2026-12-29 13:35:48,561 | INFO | hr_assistant.vector_store | Creating retriever with k=3.
+2026-12-29 13:35:48,565 | INFO | hr_assistant.llm | Initializing LLM via Portkey
+2026-12-29 13:35:49,744 | INFO | hr_assistant.agent | Creating HR agent with 1 tool(s)
+2026-12-29 13:35:49,744 | INFO | hr_assistant.agent | HR agent ready
+2026-12-29 13:35:49,744 | INFO | hr_assistant.pipeline | HR assistant agent built successfully.
+2026-12-29 13:35:49,744 | INFO | __main__ | HR assistant agent initialized and cached.
+2026-12-29 13:35:49,744 | INFO | __main__ | Initialized empty chat message history in session state.

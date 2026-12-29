@@ -1,0 +1,40 @@
+2026-12-29 12:54:04,022 | ERROR | asyncio | Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\adeshaveni\AppData\Local\Programs\Python\Python312\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\adeshaveni\AppData\Local\Programs\Python\Python312\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-12-29 12:55:25,040 | ERROR | asyncio | Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\adeshaveni\AppData\Local\Programs\Python\Python312\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\adeshaveni\AppData\Local\Programs\Python\Python312\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-12-29 12:55:25,234 | INFO | __main__ | Initializing HR assistant agent for Streamlit app...
+2026-12-29 12:55:25,234 | INFO | hr_assistant.pipeline | Building HR assistant for file: 'data\hr_policy.txt'...
+2026-12-29 12:55:25,234 | INFO | hr_assistant.vector_store | Checking if vector store exists at 'data\faiss_index': False
+2026-12-29 12:55:25,234 | INFO | hr_assistant.pipeline | No Qdrant Cloud collection found, building one from scratch...
+2026-12-29 12:55:25,235 | INFO | hr_assistant.document_loader | Loading document from 'data\hr_policy.txt'
+2026-12-29 12:55:25,236 | INFO | hr_assistant.document_loader | Loaded 1 document(s)
+2026-12-29 12:55:25,238 | INFO | hr_assistant.splitter | Split document(s) into 136 chunk(s)
+2026-12-29 12:55:25,238 | INFO | hr_assistant.pipeline | Loaded 'data\hr_policy.txt' and split it into 136 chunks.
+2026-12-29 12:55:25,238 | INFO | hr_assistant.vector_store | Building FAISS vector store from 136 chunks...
+2026-12-29 12:55:25,238 | INFO | hr_assistant.embedding | Initializing embeddings model 'jina-embeddings-v2-base-en'
+2026-12-29 12:55:33,744 | INFO | faiss.loader | Loading faiss with AVX2 support.
+2026-12-29 12:55:33,744 | INFO | faiss.loader | Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+2026-12-29 12:55:33,744 | INFO | faiss.loader | Loading faiss.
+2026-12-29 12:55:40,986 | INFO | faiss.loader | Successfully loaded faiss.
+2026-12-29 12:55:41,033 | INFO | hr_assistant.vector_store | FAISS vector store built successfully.
+2026-12-29 12:55:41,033 | INFO | hr_assistant.pipeline | Vector store built and uploaded to Qdrant Cloud.
+2026-12-29 12:55:41,033 | INFO | hr_assistant.vector_store | Creating retriever with k=3.
+2026-12-29 12:55:41,035 | INFO | hr_assistant.llm | Initializing LLM via Portkey
+2026-12-29 12:55:43,440 | INFO | hr_assistant.agent | Creating HR agent with 1 tool(s)
+2026-12-29 12:55:43,440 | INFO | hr_assistant.agent | HR agent ready
+2026-12-29 12:55:43,440 | INFO | hr_assistant.pipeline | HR assistant agent built successfully.
+2026-12-29 12:55:43,440 | INFO | __main__ | HR assistant agent initialized and cached.
+2026-12-29 12:55:43,440 | INFO | __main__ | Initialized empty chat message history in session state.

@@ -19,6 +19,10 @@ from hr_assistant.vector_store import (
     vector_store_exists,
 )
 
+from hr_assistant.logger import get_logger
+
+logger = get_logger(__name__)
+
 
 # data ingestion
 
@@ -26,16 +30,16 @@ def build_vector_store_for_document(file_path: str = config.data_file_path):
     """Load + split + embed the document,
     reusing the Qdrant Cloud collection if we have one."""
     if vector_store_exists():
-        print("Found an existing Qdrant Cloud collection, connecting to it (fast, no re-embedding).")
+        logger.info("Found an existing Qdrant Cloud collection, connecting to it (fast, no re-embedding).")
         return load_vector_store()
 
-    print("No Qdrant Cloud collection found, building one from scratch...")
+    logger.info("No Qdrant Cloud collection found, building one from scratch...")
     documents = load_document(file_path)
     chunks = split_into_chunks(documents)
-    print(f"Loaded '{file_path}' and split it into {len(chunks)} chunks.")
+    logger.info(f"Loaded '{file_path}' and split it into {len(chunks)} chunks.")
 
     vector_store = build_vector_store(chunks)
-    print("Vector store built and uploaded to Qdrant Cloud.")
+    logger.info("Vector store built and uploaded to Qdrant Cloud.")
     return vector_store
 
 
@@ -43,6 +47,7 @@ def build_vector_store_for_document(file_path: str = config.data_file_path):
 
 def build_hr_assistant(file_path: str = config.data_file_path):
     """Build the full RAG agent, ready to answer questions."""
+    logger.info(f"Building HR assistant for file: '{file_path}'...")
     config.check_api_keys()
 
     vector_store = build_vector_store_for_document(file_path)
@@ -51,11 +56,14 @@ def build_hr_assistant(file_path: str = config.data_file_path):
     @tool
     def search_hr_policy(query: str) -> str:
         """Search the HR policy document for relevant information."""
+        logger.info(f"Tool 'search_hr_policy' called with query: '{query}'")
         docs = retriever.invoke(query)
+        logger.info(f"Retrieved {len(docs)} relevant document chunk(s).")
         return "\n\n".join(doc.page_content for doc in docs)
 
     llm = get_llm()
     agent = create_hr_agent(llm, [search_hr_policy])
+    logger.info("HR assistant agent built successfully.")
 
     return agent
 
@@ -63,6 +71,8 @@ def build_hr_assistant(file_path: str = config.data_file_path):
 def ask(agent, question: str) -> str:
     """Ask the agent a question and
     return its final answer as plain text."""
+    logger.info(f"Invoking agent with question: '{question}'")
     response = agent.invoke({"messages": [{"role": "user", "content": question}]})
     answer = response["messages"][-1].content
+    logger.info("Agent returned a response successfully.")
     return answer

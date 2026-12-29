@@ -1,0 +1,45 @@
+2026-12-29 12:59:59,295 | INFO | __main__ | Initializing HR assistant agent for Streamlit app...
+2026-12-29 12:59:59,295 | INFO | hr_assistant.pipeline | Building HR assistant for file: 'data\hr_policy.txt'...
+2026-12-29 12:59:59,295 | INFO | hr_assistant.vector_store | Checking if vector store exists at 'data\faiss_index': False
+2026-12-29 12:59:59,295 | INFO | hr_assistant.pipeline | No Qdrant Cloud collection found, building one from scratch...
+2026-12-29 12:59:59,295 | INFO | hr_assistant.document_loader | Loading document from 'data\hr_policy.txt'
+2026-12-29 12:59:59,306 | INFO | hr_assistant.document_loader | Loaded 1 document(s)
+2026-12-29 12:59:59,331 | INFO | hr_assistant.splitter | Split document(s) into 136 chunk(s)
+2026-12-29 12:59:59,331 | INFO | hr_assistant.pipeline | Loaded 'data\hr_policy.txt' and split it into 136 chunks.
+2026-12-29 12:59:59,331 | INFO | hr_assistant.vector_store | Building FAISS vector store from 136 chunks...
+2026-12-29 12:59:59,331 | INFO | hr_assistant.embedding | Initializing embeddings model 'jina-embeddings-v2-base-en'
+2026-12-29 13:00:01,747 | ERROR | asyncio | Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\adeshaveni\AppData\Local\Programs\Python\Python312\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\adeshaveni\AppData\Local\Programs\Python\Python312\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-12-29 13:00:04,564 | INFO | faiss.loader | Loading faiss with AVX2 support.
+2026-12-29 13:00:04,565 | INFO | faiss.loader | Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+2026-12-29 13:00:04,565 | INFO | faiss.loader | Loading faiss.
+2026-12-29 13:00:04,625 | INFO | faiss.loader | Successfully loaded faiss.
+2026-12-29 13:00:04,646 | INFO | hr_assistant.vector_store | FAISS vector store built successfully.
+2026-12-29 13:00:04,646 | INFO | hr_assistant.pipeline | Vector store built and uploaded to Qdrant Cloud.
+2026-12-29 13:00:04,646 | INFO | hr_assistant.vector_store | Creating retriever with k=3.
+2026-12-29 13:00:04,649 | INFO | hr_assistant.llm | Initializing LLM via Portkey
+2026-12-29 13:00:05,891 | INFO | hr_assistant.agent | Creating HR agent with 1 tool(s)
+2026-12-29 13:00:05,892 | INFO | hr_assistant.agent | HR agent ready
+2026-12-29 13:00:05,892 | INFO | hr_assistant.pipeline | HR assistant agent built successfully.
+2026-12-29 13:00:05,892 | INFO | __main__ | HR assistant agent initialized and cached.
+2026-12-29 13:00:05,892 | INFO | __main__ | Initialized empty chat message history in session state.
+2026-12-29 13:00:18,280 | INFO | __main__ | User submitted question: 'hello'
+2026-12-29 13:00:18,282 | INFO | hr_assistant.pipeline | Invoking agent with question: 'hello'
+2026-12-29 13:00:19,037 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-29 13:00:19,239 | INFO | hr_assistant.pipeline | Agent returned a response successfully.
+2026-12-29 13:00:19,241 | INFO | __main__ | Displayed assistant answer and updated chat history.
+2026-12-29 13:02:28,409 | INFO | __main__ | User submitted question: 'leaves ?'
+2026-12-29 13:02:28,410 | INFO | hr_assistant.pipeline | Invoking agent with question: 'leaves ?'
+2026-12-29 13:02:28,864 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-29 13:02:28,866 | INFO | hr_assistant.pipeline | Tool 'search_hr_policy' called with query: 'leave'
+2026-12-29 13:02:32,569 | INFO | hr_assistant.pipeline | Retrieved 3 relevant document chunk(s).
+2026-12-29 13:02:33,151 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-29 13:02:33,152 | INFO | hr_assistant.pipeline | Agent returned a response successfully.
+2026-12-29 13:02:33,152 | INFO | __main__ | Displayed assistant answer and updated chat history.

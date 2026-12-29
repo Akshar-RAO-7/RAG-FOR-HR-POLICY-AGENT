@@ -1,0 +1,76 @@
+2026-12-29 13:29:54,635 | INFO | __main__ | Initializing HR assistant agent for Streamlit app...
+2026-12-29 13:29:54,636 | INFO | hr_assistant.pipeline | Building HR assistant for file: 'data\hr_policy.txt'...
+2026-12-29 13:29:54,636 | INFO | hr_assistant.tracing | LangSmith tracing ENABLED - project 'rag-hr-agent', traces at https://smith.langchain.com
+2026-12-29 13:29:54,636 | INFO | hr_assistant.vector_store | Checking if vector store exists at 'data\faiss_index': False
+2026-12-29 13:29:54,636 | INFO | hr_assistant.pipeline | No Qdrant Cloud collection found, building one from scratch...
+2026-12-29 13:29:54,721 | INFO | hr_assistant.document_loader | Loading document from 'data\hr_policy.txt'
+2026-12-29 13:29:54,721 | INFO | hr_assistant.document_loader | Loaded 1 document(s)
+2026-12-29 13:29:54,721 | INFO | hr_assistant.splitter | Split document(s) into 136 chunk(s)
+2026-12-29 13:29:54,721 | INFO | hr_assistant.pipeline | Loaded 'data\hr_policy.txt' and split it into 136 chunks.
+2026-12-29 13:29:54,721 | INFO | hr_assistant.vector_store | Building FAISS vector store from 136 chunks...
+2026-12-29 13:29:54,736 | INFO | hr_assistant.embedding | Initializing embeddings model 'jina-embeddings-v2-base-en'
+2026-12-29 13:29:58,594 | ERROR | asyncio | Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\adeshaveni\AppData\Local\Programs\Python\Python312\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\adeshaveni\AppData\Local\Programs\Python\Python312\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-12-29 13:29:59,354 | INFO | faiss.loader | Loading faiss with AVX2 support.
+2026-12-29 13:29:59,354 | INFO | faiss.loader | Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+2026-12-29 13:29:59,354 | INFO | faiss.loader | Loading faiss.
+2026-12-29 13:29:59,395 | INFO | faiss.loader | Successfully loaded faiss.
+2026-12-29 13:29:59,405 | INFO | hr_assistant.vector_store | FAISS vector store built successfully.
+2026-12-29 13:29:59,405 | INFO | hr_assistant.pipeline | Vector store built and uploaded to Qdrant Cloud.
+2026-12-29 13:29:59,405 | INFO | hr_assistant.vector_store | Creating retriever with k=3.
+2026-12-29 13:29:59,405 | INFO | hr_assistant.llm | Initializing LLM via Portkey
+2026-12-29 13:30:00,521 | INFO | hr_assistant.agent | Creating HR agent with 1 tool(s)
+2026-12-29 13:30:00,521 | INFO | hr_assistant.agent | HR agent ready
+2026-12-29 13:30:00,536 | INFO | hr_assistant.pipeline | HR assistant agent built successfully.
+2026-12-29 13:30:00,536 | INFO | __main__ | HR assistant agent initialized and cached.
+2026-12-29 13:30:00,537 | INFO | __main__ | Initialized empty chat message history in session state.
+2026-12-29 13:32:49,763 | INFO | __main__ | User submitted question: 'hello '
+2026-12-29 13:32:49,766 | INFO | hr_assistant.pipeline | Invoking agent with question: 'hello '
+2026-12-29 13:32:49,778 | WARNING | langchain_core.callbacks.manager | Error in LangChainTracer.on_chain_start callback: EnvAddressError("The LANGSMITH_AGENT_* env vars can't address a run (LANGSMITH_AGENT_ID='rag-hr-agent'): An address needs LANGSMITH_AGENT_ENVIRONMENT as well.")
+2026-12-29 13:32:49,780 | WARNING | langchain_core.callbacks.manager | Error in LangChainTracer.on_chain_start callback: EnvAddressError("The LANGSMITH_AGENT_* env vars can't address a run (LANGSMITH_AGENT_ID='rag-hr-agent'): An address needs LANGSMITH_AGENT_ENVIRONMENT as well.")
+2026-12-29 13:32:49,782 | WARNING | langchain_core.callbacks.manager | Error in LangChainTracer.on_chat_model_start callback: EnvAddressError("The LANGSMITH_AGENT_* env vars can't address a run (LANGSMITH_AGENT_ID='rag-hr-agent'): An address needs LANGSMITH_AGENT_ENVIRONMENT as well.")
+2026-12-29 13:32:50,969 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-29 13:32:50,987 | WARNING | langchain_core.callbacks.manager | Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 01a2c0d2-cb3a-77ac-83f7-5d39fd366b5e.')
+2026-12-29 13:32:50,989 | WARNING | langchain_core.callbacks.manager | Error in LangChainTracer.on_chain_end callback: TracerException('No indexed run ID 01a2c0d2-cb36-717f-b275-b5d51c44623e.')
+2026-12-29 13:32:50,990 | WARNING | langchain_core.callbacks.manager | Error in LangChainTracer.on_chain_end callback: TracerException('No indexed run ID 01a2c0d2-cb34-723d-9d59-b05e79508714.')
+2026-12-29 13:32:50,990 | INFO | hr_assistant.pipeline | Agent returned a response successfully.
+2026-12-29 13:32:50,991 | INFO | __main__ | Displayed assistant answer and updated chat history.
+2026-12-29 13:32:59,931 | INFO | __main__ | User submitted question: 'leaves '
+2026-12-29 13:32:59,934 | INFO | hr_assistant.pipeline | Invoking agent with question: 'leaves '
+2026-12-29 13:32:59,934 | WARNING | langchain_core.callbacks.manager | Error in LangChainTracer.on_chain_start callback: EnvAddressError("The LANGSMITH_AGENT_* env vars can't address a run (LANGSMITH_AGENT_ID='rag-hr-agent'): An address needs LANGSMITH_AGENT_ENVIRONMENT as well.")
+2026-12-29 13:32:59,935 | WARNING | langchain_core.callbacks.manager | Error in LangChainTracer.on_chain_start callback: EnvAddressError("The LANGSMITH_AGENT_* env vars can't address a run (LANGSMITH_AGENT_ID='rag-hr-agent'): An address needs LANGSMITH_AGENT_ENVIRONMENT as well.")
+2026-12-29 13:32:59,936 | WARNING | langchain_core.callbacks.manager | Error in LangChainTracer.on_chat_model_start callback: EnvAddressError("The LANGSMITH_AGENT_* env vars can't address a run (LANGSMITH_AGENT_ID='rag-hr-agent'): An address needs LANGSMITH_AGENT_ENVIRONMENT as well.")
+2026-12-29 13:33:00,152 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-29 13:33:00,158 | WARNING | langchain_core.callbacks.manager | Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 01a2c0d2-f2e0-704e-a342-17dc135b09e7.')
+2026-12-29 13:33:00,159 | WARNING | langchain_core.callbacks.manager | Error in LangChainTracer.on_chain_end callback: TracerException('No indexed run ID 01a2c0d2-f2df-73bf-b679-d2dfd7430945.')
+2026-12-29 13:33:00,162 | WARNING | langchain_core.callbacks.manager | Error in LangChainTracer.on_chain_start callback: EnvAddressError("The LANGSMITH_AGENT_* env vars can't address a run (LANGSMITH_AGENT_ID='rag-hr-agent'): An address needs LANGSMITH_AGENT_ENVIRONMENT as well.")
+2026-12-29 13:33:00,165 | WARNING | langchain_core.callbacks.manager | Error in LangChainTracer.on_tool_start callback: EnvAddressError("The LANGSMITH_AGENT_* env vars can't address a run (LANGSMITH_AGENT_ID='rag-hr-agent'): An address needs LANGSMITH_AGENT_ENVIRONMENT as well.")
+2026-12-29 13:33:00,166 | INFO | hr_assistant.pipeline | Tool 'search_hr_policy' called with query: 'leave policy'
+2026-12-29 13:33:00,167 | WARNING | langchain_core.callbacks.manager | Error in LangChainTracer.on_retriever_start callback: EnvAddressError("The LANGSMITH_AGENT_* env vars can't address a run (LANGSMITH_AGENT_ID='rag-hr-agent'): An address needs LANGSMITH_AGENT_ENVIRONMENT as well.")
+2026-12-29 13:33:02,048 | WARNING | langchain_core.callbacks.manager | Error in LangChainTracer.on_retriever_end callback: TracerException('No indexed run ID 01a2c0d2-f3c8-75f8-b267-4df43f2a8050.')
+2026-12-29 13:33:02,049 | INFO | hr_assistant.pipeline | Retrieved 3 relevant document chunk(s).
+2026-12-29 13:33:02,049 | WARNING | langchain_core.callbacks.manager | Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 01a2c0d2-f3c5-7052-b9e1-7dcab487ced4.')
+2026-12-29 13:33:02,050 | WARNING | langchain_core.callbacks.manager | Error in LangChainTracer.on_chain_end callback: TracerException('No indexed run ID 01a2c0d2-f3c2-7266-9337-3f8d4bee763b.')
+2026-12-29 13:33:02,051 | WARNING | langchain_core.callbacks.manager | Error in LangChainTracer.on_chain_start callback: EnvAddressError("The LANGSMITH_AGENT_* env vars can't address a run (LANGSMITH_AGENT_ID='rag-hr-agent'): An address needs LANGSMITH_AGENT_ENVIRONMENT as well.")
+2026-12-29 13:33:02,053 | WARNING | langchain_core.callbacks.manager | Error in LangChainTracer.on_chat_model_start callback: EnvAddressError("The LANGSMITH_AGENT_* env vars can't address a run (LANGSMITH_AGENT_ID='rag-hr-agent'): An address needs LANGSMITH_AGENT_ENVIRONMENT as well.")
+2026-12-29 13:33:02,812 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-29 13:33:02,813 | WARNING | langchain_core.callbacks.manager | Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 01a2c0d2-fb25-71ba-98df-2434c0963531.')
+2026-12-29 13:33:02,813 | WARNING | langchain_core.callbacks.manager | Error in LangChainTracer.on_chain_end callback: TracerException('No indexed run ID 01a2c0d2-fb24-7509-8cf5-21189086f5c0.')
+2026-12-29 13:33:02,814 | WARNING | langchain_core.callbacks.manager | Error in LangChainTracer.on_chain_end callback: TracerException('No indexed run ID 01a2c0d2-f2de-743e-b44f-7e51ce7089da.')
+2026-12-29 13:33:02,814 | INFO | hr_assistant.pipeline | Agent returned a response successfully.
+2026-12-29 13:33:02,815 | INFO | __main__ | Displayed assistant answer and updated chat history.
+2026-12-29 13:35:41,214 | ERROR | asyncio | Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\adeshaveni\AppData\Local\Programs\Python\Python312\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\adeshaveni\AppData\Local\Programs\Python\Python312\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
